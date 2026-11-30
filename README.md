@@ -66,29 +66,6 @@ status     : Open to collaborations 🚀
 
 </div>
 
----
-
-<div align="center">
-
-## 🏆 Achievements
-
-<img src="https://img.shields.io/badge/🤖_AI_Student-Al--Mustansiriyah-blue?style=for-the-badge&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/💻_Main_Lang-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/⚛️_Framework-React-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/🐍_Also_Knows-Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/🌍_Country-Iraq-CC0001?style=for-the-badge&labelColor=0d1117" />
-
-</div>
-
----
-
-<div align="center">
-
-## 📈 Activity Graph
-
-[![Hussein's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=tokyojs1&bg_color=0d1117&color=58A6FF&line=58A6FF&point=ffffff&area=true&hide_border=true)](https://github.com/tokyojs1)
-
-</div>
 
 ---
 
