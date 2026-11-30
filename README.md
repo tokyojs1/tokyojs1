@@ -10,8 +10,7 @@
 
 <br/>
 
-<!-- Profile Views -->
-<img src="https://komarev.com/ghpvc/?username=tokyojs1&label=Profile+Views&color=0e75b6&style=flat-square" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=tokyojs1&label=Profile+Views&color=58A6FF&style=flat-square" alt="Profile Views"/>
 
 </div>
 
@@ -57,12 +56,13 @@ status     : Open to collaborations 🚀
 
 ## 📊 GitHub Stats
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=tokyojs1&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tokyojs1&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=tokyojs1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&rank_icon=github"/>
+&nbsp;&nbsp;
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tokyojs1&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=tokyojs1&theme=tokyonight&hide_border=true&background=0d1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=tokyojs1&theme=tokyonight&hide_border=true&background=0d1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" width="60%"/>
 
 </div>
 
@@ -70,9 +70,23 @@ status     : Open to collaborations 🚀
 
 <div align="center">
 
-## 🏆 GitHub Trophies
+## 🏆 Achievements
 
-<img src="https://github-profile-trophy.vercel.app/?username=tokyojs1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%"/>
+<img src="https://img.shields.io/badge/🤖_AI_Student-Al--Mustansiriyah-blue?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/💻_Main_Lang-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/⚛️_Framework-React-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/🐍_Also_Knows-Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/🌍_Country-Iraq-CC0001?style=for-the-badge&labelColor=0d1117" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 📈 Activity Graph
+
+[![Hussein's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=tokyojs1&bg_color=0d1117&color=58A6FF&line=58A6FF&point=ffffff&area=true&hide_border=true)](https://github.com/tokyojs1)
 
 </div>
 
@@ -102,29 +116,17 @@ status     : Open to collaborations 🚀
 
 ## 📫 Connect With Me
 
-<a href="https://discord.com/users/304796378494926848">
-  <img src="https://img.shields.io/badge/Discord-Hussein-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d1117"/>
-</a>
 <a href="https://github.com/tokyojs1">
   <img src="https://img.shields.io/badge/GitHub-tokyojs1-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117"/>
 </a>
+&nbsp;
+<a href="https://discord.com/users/304796378494926848">
+  <img src="https://img.shields.io/badge/Discord-Hussein-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d1117"/>
+</a>
+&nbsp;
 <a href="https://discord.gg/zgYgRFnznA">
   <img src="https://img.shields.io/badge/Server-Power%20Studio-7289DA?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d1117"/>
 </a>
-
-</div>
-
----
-
-<div align="center">
-
-## 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tokyojs1/tokyojs1/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tokyojs1/tokyojs1/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/tokyojs1/tokyojs1/output/github-contribution-grid-snake-dark.svg"/>
-</picture>
 
 </div>
 
