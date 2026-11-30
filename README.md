@@ -40,7 +40,7 @@ status     : Open to collaborations 🚀
 ## 🛠️ Tech Stack & Skills
 
 ### 💻 Languages
-<img src="https://skillicons.dev/icons?i=js,python,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,html,css&theme=dark" />
 
 ### ⚙️ Frameworks & Libraries
 <img src="https://skillicons.dev/icons?i=react,nodejs,express&theme=dark" />
